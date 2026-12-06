@@ -65,7 +65,9 @@ values of the sketch.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-<img width="812" height="870" alt="Screenshot 2026-12-04 151607" src="https://github.com/user-attachments/assets/2ac0814b-9dc6-4e78-9327-23f0dd1636cd" />
+<img width="1917" height="1020" alt="Screenshot 2026-11-30 124943" src="https://github.com/user-attachments/assets/c3f87258-de2a-4c26-91f8-fc25fba019fa" />
+<img width="1911" height="1008" alt="Screenshot 2026-11-30 124544" src="https://github.com/user-attachments/assets/b3054069-17f5-4d27-8a3b-1d3ba803774c" />
+
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
